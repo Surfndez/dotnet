@@ -9,7 +9,7 @@
   "devDependencies": {
     "@types/node": "^10.9.4",
     "@types/vscode": "1.69.0",
-    "js-yaml": ">=3.13.1",
+    "js-yaml": ">=4.2.0",
     "minimatch": "3.0.5",
     "rimraf": "2.6.3",
     "tslint": "^5.11.0",
